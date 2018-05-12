@@ -1,4 +1,4 @@
-# Software Design Documentation
+# Software Design Description
 
 * Arzu KAYA 201541411
 * İsmail Berkcan GÜLTEN 201311022
