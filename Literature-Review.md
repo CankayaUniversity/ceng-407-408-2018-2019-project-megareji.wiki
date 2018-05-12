@@ -1,3 +1,8 @@
+# Literature Review
+
+* Arzu Kaya 201511414
+* İsmail Berkcan Gülten 201311022
+
 # Abstract
 Today, technology is preferred instead of traditional methods in many areas of work life. In this study, we review the review to highlight many perspectives for our project Mega Reji. Mega Reji is a gamified application that will be used by a film production company. Mega Reji gives users chance of communication with each other, planning their schedules, arranging preproduction process, production process and post production process. The goal of this project is, improve the performance of a film production team by enhancing their activities (e.g. managing their time effectively). To this end, we investigate the notion of gamification and state of art for movie production systems. To evaluate our system design we conduct Monte Carlo Simulation. 
 
