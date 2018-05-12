@@ -1,3 +1,4 @@
+# Mega Reji: A gamified mobile application framework for stage management system
 # Software Design Document
 
 * Arzu KAYA 201541411
