@@ -1,3 +1,5 @@
+# Mega Reji: A gamified mobile application framework for stage management system
+
 # Software Requirements Specification
 * İsmail Berkcan GÜLTEN 201311022
 * Arzu Kaya 201511414
