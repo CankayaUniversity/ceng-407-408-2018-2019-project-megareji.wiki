@@ -23,18 +23,36 @@ The research shows that there are various gamified mobile and web applications a
 ### 1.3.1. Foursquare and Swarm
 Foursquare and Swarm are popular and frequently used mobile application. Foursquare and Swarm interact with each other. With Foursquare people can see other people’s advices about places and they can get inform about places’ features like opening and closing times, prices, etc. On the other hand with Swarm people get some points and rewards by checking in from their mobile devices. Depending on how often he/ she visit a place, it is possible to have different status names. They can make gifts or discounts depending on how much you check in restaurants and cafés. Based on the features of this application, it is possible to see places your friends are looking and liking. The playing elements increase the number of users to check in and visit more places.
 
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/IMG_9553.PNG)
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/IMG_9554.PNG)
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/IMG_9555.PNG)
             
 Figure 1: Swarm reward system
 	
 ### 1.3.2. Nike +	
 Nike has developed a special system for some of its products. This system has been expanded with the elements of play. With this system, people liked and liked to play sports. Users can be included in this ecosystem by purchasing Nike + products and installing the Nike + app on smartphones or smartphones. Sensors on Nike + products communicate with intelligent devices to increase the number of steps, distance, speed, By integrating data with Nike + application, users are encouraging spores. The fact that the Nike + application, which features gaming, helps users to target by giving them prizes, increasing the brand's commitment to users. The used play items create a fun mutualist situation between Nike and the users. Nike sells more products, and users have fun while buying and using the product.
 
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/IMG_9560.PNG)
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/IMG_9561.PNG)
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/IMG_9562.PNG)
 
+Figure 2: Nike+ Run Reward System
 
 ### 1.3.3. BanaBak	
 The Bana Bak application is an application put on the market by the world famous P&G company. This application is only an example of plaything involving university students. In this application, users answer the questions, check in at the places where P&G products are found, and earn coins by proving that they buy P&G products. It is possible to spend these coins with certain options. Users can plant a sapling with these coins, photographic machine, bag, P&G products. Because it is the leader table, the users are allowed to enter the race with their surroundings. P&G offers the opportunity to use this product to increase awareness and add juvenile traits to its products.
+
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/IMG_9556.PNG)
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/IMG_9557.PNG)
+
+Figure 3: BanaBak Reward System
+
 ### 1.3.4. ScrumKnowsy	
 The ScrumKnowsy application is an application that uses the gamified system to improve the Scrum information of people or teams. This application contains specific questions and answers. Each question in the question has a different rating. Users and teams can develop scrum capabilities using this application.
+
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/Ads1ız.png)
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/Adsız.png)
+
+Figure 4: ScrumKnowsy Reward System
 
 ### 1.3.5. Visual Studio Achievements	
 Visual Studio Achievements is an add-on that is equipped with the gamifaction elements loaded into visual studio. The purpose of this extension is to remove the tedium of writing code. With this add-on, users can reach a certain level according to the codes they write. They can share this level with their friends. It can be seen how many people have written the code. With this add-on, Microsoft creates a special page where users can share their levels to make them feel more specific. With this add-on, I was encouraged to write code by collecting different badges. In this application, it is desired that the platform is more used and used while the Microsoft is added to the actual playground to be more fun than other programming environments and programming languages.
