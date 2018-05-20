@@ -23,9 +23,7 @@ The research shows that there are various gamified mobile and web applications a
 ### 1.3.1. Foursquare and Swarm
 Foursquare and Swarm are popular and frequently used mobile application. Foursquare and Swarm interact with each other. With Foursquare people can see other people’s advices about places and they can get inform about places’ features like opening and closing times, prices, etc. On the other hand with Swarm people get some points and rewards by checking in from their mobile devices. Depending on how often he/ she visit a place, it is possible to have different status names. They can make gifts or discounts depending on how much you check in restaurants and cafés. Based on the features of this application, it is possible to see places your friends are looking and liking. The playing elements increase the number of users to check in and visit more places.
 
-![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/IMG_9553.PNG)
-![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/IMG_9554.PNG)
-![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/IMG_9555.PNG)
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/IMG_9553.PNG)![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/IMG_9554.PNG)![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/IMG_9555.PNG)
             
 Figure 1: Swarm reward system
 	
