@@ -1,4 +1,4 @@
-**# Mega Reji**
+# **Mega Reji**
 
 * İsmail Berkcan GÜLTEN
 * Arzu KAYA
