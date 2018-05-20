@@ -14,13 +14,8 @@ In film production process, production director and general coordinator finish t
 Mega Reji are planned to have several features that needs to function. In preproduction part, scenario writers are able to write scenario by using the Mega Reji application, then actors are able to see a report is prepared by application, and also the other part of crew can access the report partially. Lastly, the schedule will be create and whole crew can access it by using their computers, smart phones or tablets. In Production part, the production director works with location map in addition to location photo. By this way, the entire team will be able to reach distance and time information, where to get the services, where to refresh the make-up, the sound level of the environment, the food menu information at any time. In post-production part, whole crew or authorized people can access the which phase of post-production is working. Production team does not work on application. General coordinator links the application and real life and controls the system. In addition to previous applications, cast crew is able to sign their unavailable times to schedule, and then application calculates statistics of total unavailable times for each person, so time management is more efficient for shooting. Addition to cast crew, movie extras can be added the application. Production director confirms the information that comes from each person in the crew. Image group comments on the location photos that are added before the application. By this way, the camera assistant can see where the camera vehicle can park the in outdoor shooting according to the reports of the production group, and report that the cards have been delivered to the post-production assistant. Light group can see what materials they need in outdoors and who they need from the set team, they can transfer their requests to the set supervisor. The art group can offer their views to director and take requests from production group. Set group does every type of work.
 
 ## 1.3	Glossary
-Term	Definition
-Participant	A person interacts with the Mega Reji application such as producer, scenarist.
-Stakeholder	A person who has interest or concern in the project.
-Scrum Scrum is an iterative and incremental agile software development framework for managing product development. [1]
-Agile Development	Agile software development is a conceptual framework for undertaking software engineering projects which is used in order to minimize the risks. [2] 
-Software Management	Software management is the method used to develop the project in the best way.
-Gamification	Gamification is application of reward system into software applications.
+
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/glossarySRS.png)
 
 ## 1.4	Overview of the Document
 The second part of this SRS explains functionalities of the Mega Reji: A Gamified Mobile Application Framework for Film Production System. Informal requirements are described and it is a context for technical requirement specification in the Requirement Specification chapter. Requirement Specification chapter is written for software developers and details of the functionality of the simulation are described in technical terms.
@@ -55,8 +50,9 @@ Use Case:
 		MakeAPlan
 Diagram:
  
-Figure 1 Pre-Production Mode
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/useCase_preprod.jpg)
 
+Figure 1: Pre-Production Mode
 
 
 Brief Description:
@@ -83,18 +79,11 @@ Use Case:
 		Send Notification
 
 
-
-
-
-
-
-
-
-
-
 Diagram:	
+
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/useCase_prod.jpg.png)
  
-Figure 2 Production Mode
+Figure 2: Production Mode
 
 Brief Description:
 Figure 2  is Production use case diagram, In this use case diagram, Sound, Display Light, Art, Production, Producer, Director and Stage Groups can access this mode. This mode is the section where camera shots begin. Users are expected to create some reports to ensure coordination. These reports will help solve the business more easily.
@@ -115,8 +104,9 @@ Use Case:
 
 Diagram:
  
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/useCase_postprod.jpg.png)
 
-Figure 3 Post Production Mode
+Figure 3: Post Production Mode
 Brief Description:
 Figure 2  is Post Production use case diagram, In this use case diagram Post Production Group can access this mode. This mode about the section in which the section is reported after the shootings are over.
 Initial Step by Step Description:
