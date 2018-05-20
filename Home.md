@@ -1,1 +1,7 @@
-Welcome to the ceng-407-408-project-megareji wiki!
+**# Mega Reji**
+
+* İsmail Berkcan GÜLTEN
+* Arzu KAYA
+
+Web Page: [https://megareji.wordpress.com](https://megareji.wordpress.com)
+
