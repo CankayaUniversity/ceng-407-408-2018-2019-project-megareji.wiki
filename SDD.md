@@ -60,7 +60,8 @@ Figure 3: Our planned Gannt Chart
 
 
 ## 2.2.	Class Diagram
-![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/UML%20(2).png)
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/UML%20(3).png)
+
 Figure 4: Class Diagram of Mega Reji Project
 
 Figure 4, shows that information about connection between the systems within Mega Reji. There are three main systems which consist of Pre-Production, Production and Post Production. Pre-Production system includes EnterActor, WriteScenario, MakePlan, OfferActor, Approve, OfferPlace functions. Production System includes MakeAPlan, SendNotification, ViewAllRequestReport, ViewLocationReport and CreateRequestReport functions. MakeAPlan and SendNotification functions are used by both Pre-Production and Production Classes. In PostProduction class there is an function which is callled CreatePostProductionReport. 
