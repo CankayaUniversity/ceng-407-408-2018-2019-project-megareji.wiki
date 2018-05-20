@@ -35,12 +35,7 @@ Scripting part of the project is occurred using java in mobile application which
 	
 ## 1.3	Glossary
 
-Term	Definition
-BLOCK DIAGRAM	The type of schema which the components in the system are displayed in blocks.
-PARTICIPANT	The user who interacts with the simulation environment. Generally Medical Aid Man, Privates Sergeants, Militant Lifesaver, Commissioned Officer
-in Turkish Armed Forces.
-SDD	Software Design Document.
-UML DIAGRAM	It is a modelling language which is used in Software Engineering.
+
 
 ## 1.4	Overview of Document
 The remaining part of this document consist of three parts. Section 2 is Architectural Design which describes the project development phases and class diagram of the system and architecture design of Mega Reji application which describes actors, exceptions, basic sequences, priorities, pre-conditions and post conditions. In addition to project development phases and class diagram in section 2, there is an activity diagram. Section 3 is Use Case Realization which includes block diagram of the system. This block diagram is designed according to use cases in SRS document. Section 4 is related to user interface design. In this section we have shown some sample screenshots from Mega Reji application. 
