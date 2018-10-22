@@ -1,0 +1,1 @@
+[Work Plan](https://github.com/CankayaUniversity/ceng-407-408-project-megareji/blob/master/WorkPlan_MegaReji-1.png)
