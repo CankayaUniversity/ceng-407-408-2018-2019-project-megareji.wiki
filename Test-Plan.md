@@ -66,7 +66,7 @@ Production and producer groups members select show place reports button and they
 Post production group members select create post production report button and they are directed to create post production report page.
 
 ## 5.1.2 Test Cases
-
-
+![](https://github.com/CankayaUniversity/ceng-407-408-project-megareji/blob/master/testC1.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-project-megareji/blob/master/testC2.png)
        
 
