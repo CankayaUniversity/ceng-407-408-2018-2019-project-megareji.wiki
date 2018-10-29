@@ -5,6 +5,7 @@ Graphical user interface features, the use case of Mega Reji is planned to be te
 ## 1.3 	Scope
 This document includes the test plan of the use cases, test design specifications and the test cases correspond to test plan.
 ## 1.4 	Terminology
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/ekran_görüntüsü/terminology.png)
 # 2.	FEATURES TO BE TESTED
 This section lists and gives a brief description of all the major features to be tested. Mega Reji has three main part: Pre- Production Mode, Production Mode ande Post Production mode. In this section Graphical User Interface of Mega Reji and Mobile Application features will be discussed for testing.
 ## 2.1 	Graphical User Interface (GUI)
@@ -18,7 +19,7 @@ Describe under what conditions the testing of the product is considered successf
 •	95% of the test cases passed
 •	All High and Medium Priority test cases passed
  
-#4.	REFERENCES
+# 4.	REFERENCES
 [1] 	CankayaUniversity, “CankayaUniversity/ceng-407-408-project-megareji,” GitHub. [Online]. Available: https://github.com/CankayaUniversity/ceng-407-408-project-megareji/wiki/SRS. [Accessed: 23-Oct-2018].
 [2] 	CankayaUniversity, “CankayaUniversity/ceng-407-408-project-megareji,” GitHub. [Online]. Available: https://github.com/CankayaUniversity/ceng-407-408-project-megareji/wiki/SDD. [Accessed: 23-Oct-2018].
 # 5.	TEST DESIGN SPECIFICATIONS
@@ -65,8 +66,63 @@ Production and producer groups members select show place reports button and they
 #### 5.1.1.15	Create Post Production Report Button (GUI.CREATE_POST_PROD_REP.BTN)
 Post production group members select create post production report button and they are directed to create post production report page.
 
-## 5.1.2 Test Cases
+### 5.1.2 Test Cases
 ![](https://github.com/CankayaUniversity/ceng-407-408-project-megareji/blob/master/testC1.png)
 ![](https://github.com/CankayaUniversity/ceng-407-408-project-megareji/blob/master/testC2.png)
        
+## 5.2 Mobile Application(MA)
+### 5.2.1 Subfeatures to be Tested
+#### 5.2.1.1 Control Email System (MA.CONT_EMAIL)
+Controls whether email system works or not.
 
+### 5.2.2 Test Cases
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/ekran_görüntüsü/testc3.png)
+
+# 6.Detailed Test Cases
+## 6.1 GUI.LOGIN.BTN
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/ekran_görüntüsü/gui_login.png)
+
+## 6.2 	GUI.REG.BTN
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/ekran_görüntüsü/gui_reg.png)
+
+## 6.3 	GUI.ENTER_ACT_INFO.BTN
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/ekran_görüntüsü/gui_act_info.png)
+
+## 6.4 	GUI.SAVE_ACT_INFO.BTN
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/ekran_görüntüsü/gui_save_act.png)
+
+## 6.5 	GUI.SHOW_ALL_REQ_REP.BTN
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/ekran_görüntüsü/gui_show_all_req_rep.png)
+
+## 6.6 	GUI.CONFIRM_ACT.BTN
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/ekran_görüntüsü/confirm_act.png)
+
+## 6.7 	GUI.CONFIRM_PLACE.BTN
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/ekran_görüntüsü/confirm_place.png)
+
+## 6.8 	GUI.SEND_NOT.BTN
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/ekran_görüntüsü/send_not.png)
+
+## 6.9 	GUI.OFFER_PLACE.BTN
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/ekran_görüntüsü/offer_place.png)
+
+## 6.10 GUI.OFFER_ACT.BTN
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/ekran_görüntüsü/offer_Act.png)
+
+## 6.11 GUI.WRITE_SCN.BTN
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/ekran_görüntüsü/write_scn.png)
+
+## 6.12 GUI.CREATE_PLAN.BTN
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/ekran_görüntüsü/create_plan.png)
+
+## 6.13 GUI.CREATE_REQ_REP.BTN
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/ekran_görüntüsü/create_req_rep.png)
+
+## 6.14 GUI.SHOW_PLACE_REP.BTN
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/ekran_görüntüsü/show_Place_Rep.png)
+
+## 6.15 GUI.CREATE_POST_PROD_REP.BTN
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/ekran_görüntüsü/create_post_prod_rep.png)
+
+## 6.16 MA.EMAIL
+![](https://github.com/arzukaya/ceng-407-408-project-megareji/blob/master/ekran_görüntüsü/MA_email.png)
