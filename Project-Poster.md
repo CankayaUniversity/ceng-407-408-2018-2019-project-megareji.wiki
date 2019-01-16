@@ -1,0 +1,1 @@
+[poster](https://github.com/CankayaUniversity/ceng-407-408-project-megareji/blob/master/MegaReji_Project_Poster.pdf)
